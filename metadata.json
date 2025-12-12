@@ -1,0 +1,7 @@
+{
+  "name": "CV Forge AI",
+  "description": "A comprehensive AI-powered CV builder and customizer designed to create ATS-friendly resumes. Features intelligent skill extraction, achievement quantification, and job relevance analysis.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}

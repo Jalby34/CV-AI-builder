@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CV Forge AI</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              brand: {
+                blue: '#2557a7',     // Indeed-like Primary Blue
+                dark: '#2d2d2d',     // Main Text
+                gray: '#f3f2f1',     // App Background
+                light: '#ffffff',    // Card Background
+                accent: '#003A9B',   // Darker Blue for hover
+              },
+              status: {
+                success: '#059669',
+                warning: '#d97706',
+                error: '#dc2626',
+              }
+            },
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+            },
+            boxShadow: {
+              'card': '0 2px 8px rgba(0,0,0,0.08)',
+              'float': '0 4px 16px rgba(0,0,0,0.12)',
+            }
+          }
+        }
+      }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+      body { font-family: 'Inter', sans-serif; }
+      
+      /* Custom Scrollbar for sleek look */
+      ::-webkit-scrollbar { width: 6px; height: 6px; }
+      ::-webkit-scrollbar-track { background: transparent; }
+      ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 3px; }
+      ::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
+
+      @media print {
+        @page { margin: 0; size: auto; }
+        body { background: white; }
+        #root { display: block; height: auto; overflow: visible; }
+        .no-print { display: none !important; }
+        .print-only { display: block !important; }
+        .resume-page { 
+          box-shadow: none !important; 
+          margin: 0 !important; 
+          width: 100% !important; 
+          transform: none !important; 
+        }
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.30.0",
+    "@heroicons/react/": "https://aistudiocdn.com/@heroicons/react@^2.2.0/"
+  }
+}
+</script>
+</head>
+  <body class="bg-brand-gray text-brand-dark h-screen overflow-hidden selection:bg-brand-blue selection:text-white">
+    <div id="root" class="h-full flex flex-col"></div>
+  </body>
+</html>
